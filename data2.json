@@ -1,0 +1,60 @@
+[
+    {
+        "name": "Page Views",
+        "logo": "./images/icon-facebook.svg",
+        "description":"87",
+        "up": "./images/icon-up.svg",
+        "figcaption":"3%"
+    },
+    {
+        "name": " Likes",
+        "logo": "./images/icon-facebook.svg",
+        "description":"52",
+        "up": "./images/icon-down.svg",
+        "figcaption":"2%"
+    },
+    {
+        "name": " Likes",
+        "logo": "./images/icon-instagram.svg",
+        "description":"5462",
+        "up": "./images/icon-up.svg",
+        "figcaption":"2257%"
+    },
+    {
+        "name": "Profile Views",
+        "logo": "./images/icon-instagram.svg",
+        "description":"52K",
+        "up": "./images/icon-up.svg",
+        "figcaption":"1375%"
+    },
+     {
+        "name": " Retweets",
+        "logo": "./images/icon-twitter.svg",
+        "description":" 117",
+        "up": "./images/icon-up.svg",
+        "figcaption":"303%"
+    },
+     {
+        "name": " Likes",
+        "logo": "./images/icon-twitter.svg",
+        "description":"507",
+        "up": "./images/icon-up.svg",
+        "figcaption":"553%"
+    },
+    {
+        "name": " Likes",
+        "logo": "./images/icon-youtube.svg",
+        "description":"107",
+        "up": "./images/icon-down.svg",
+        "figcaption":"19%"
+    },
+     {
+        "name": " Total Views",
+        "logo": "./images/icon-youtube.svg",
+        "description":" 1407",
+        "up": "./images/icon-down.svg",
+        "figcaption":"12%"
+    }
+     
+     
+]

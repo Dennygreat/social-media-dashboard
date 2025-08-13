@@ -1,0 +1,34 @@
+[
+    {
+        "logo": "./images/icon-facebook.svg",
+        "name": "@nathanf",
+        "description": "1987",
+        "years":"12 today",
+        "image":"./images/icon-up.svg"
+
+    },
+     {
+        "logo": "./images/icon-twitter.svg",
+        "name": "@nathanf",
+        "description": "1044",
+        "years":"99 Today",
+        "image":"./images/icon-up.svg"
+       
+    },
+      {
+        "logo": "./images/icon-instagram.svg",
+        "name": "@realnathanf",
+        "description": "11k",
+        "years":"1099 Today",
+        "image":"./images/icon-up.svg"
+        
+    },
+     {
+        "logo": "./images/icon-youtube.svg",
+        "name": " Nathan F.",
+        "description": "8239",
+        "years":"144 Today",
+        "image":"./images/icon-down.svg"
+       
+    }
+]
